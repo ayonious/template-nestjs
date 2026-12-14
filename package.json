@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@nestjs/testing": "^12.6.3",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "typescript": "^7.0.2"
   }
 }
